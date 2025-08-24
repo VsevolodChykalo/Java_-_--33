@@ -1,0 +1,393 @@
+/*
+ * Custom Swagger UI Styles for Order Management Platform
+ * This file customizes the appearance of Swagger UI to match our design
+ * 
+ * To use this CSS:
+ * 1. Copy the contents of this file
+ * 2. In Swagger UI, go to Settings (gear icon)
+ * 3. Paste the CSS in the "Custom CSS" section
+ * 4. Click "Apply"
+ * 
+ * Features:
+ * - Custom color scheme matching the platform design
+ * - Modern card-based layout with shadows
+ * - Improved typography and spacing
+ * - Responsive design elements
+ * - Hover effects and animations
+ */
+
+/* Custom Swagger UI Styles */
+:root {
+    --primary-color: #6366f1;
+    --secondary-color: #8b5cf6;
+    --accent-color: #06b6d4;
+    --success-color: #10b981;
+    --warning-color: #f59e0b;
+    --danger-color: #ef4444;
+}
+
+/* Header customization */
+.swagger-ui .topbar {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)) !important;
+    padding: 20px 0;
+}
+
+.swagger-ui .topbar .download-url-wrapper .select-label {
+    color: white !important;
+    font-weight: 600;
+}
+
+.swagger-ui .topbar .download-url-wrapper input {
+    border-radius: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.swagger-ui .topbar .download-url-wrapper input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.swagger-ui .topbar .download-url-wrapper .btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    color: white;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.swagger-ui .topbar .download-url-wrapper .btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Main content area */
+.swagger-ui .info {
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    margin: 2rem 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    border: none;
+}
+
+.swagger-ui .info .title {
+    color: var(--primary-color) !important;
+    font-size: 2.5rem !important;
+    font-weight: 700 !important;
+    margin-bottom: 1rem;
+}
+
+.swagger-ui .info .description {
+    color: #6b7280 !important;
+    font-size: 1.1rem !important;
+    line-height: 1.6;
+}
+
+/* Operation blocks */
+.swagger-ui .opblock {
+    border-radius: 15px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    border: none;
+    overflow: hidden;
+}
+
+.swagger-ui .opblock.opblock-get {
+    border-color: var(--success-color);
+}
+
+.swagger-ui .opblock.opblock-post {
+    border-color: var(--primary-color);
+}
+
+.swagger-ui .opblock.opblock-put {
+    border-color: var(--warning-color);
+}
+
+.swagger-ui .opblock.opblock-delete {
+    border-color: var(--danger-color);
+}
+
+.swagger-ui .opblock .opblock-summary {
+    padding: 1.5rem;
+    background: white;
+}
+
+.swagger-ui .opblock .opblock-summary-method {
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.875rem;
+    padding: 8px 16px;
+    min-width: 80px;
+    text-align: center;
+}
+
+.swagger-ui .opblock.opblock-get .opblock-summary-method {
+    background: var(--success-color);
+}
+
+.swagger-ui .opblock.opblock-post .opblock-summary-method {
+    background: var(--primary-color);
+}
+
+.swagger-ui .opblock.opblock-put .opblock-summary-method {
+    background: var(--warning-color);
+}
+
+.swagger-ui .opblock.opblock-delete .opblock-summary-method {
+    background: var(--danger-color);
+}
+
+.swagger-ui .opblock .opblock-summary-path {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.swagger-ui .opblock .opblock-summary-description {
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+/* Operation details */
+.swagger-ui .opblock .opblock-details {
+    background: #f8fafc;
+    padding: 1.5rem;
+}
+
+.swagger-ui .opblock .opblock-details .opblock-details-header {
+    background: white;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.swagger-ui .opblock .opblock-details .opblock-details-header h4 {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Parameters and responses */
+.swagger-ui .opblock .parameters-container {
+    background: white;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.swagger-ui .opblock .responses-wrapper {
+    background: white;
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.swagger-ui .opblock .responses-wrapper .responses-inner h4 {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+/* Buttons */
+.swagger-ui .opblock .opblock-details .try-out__btn {
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 600;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.swagger-ui .opblock .opblock-details .try-out__btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.swagger-ui .opblock .opblock-details .execute-wrapper .btn.execute {
+    background: linear-gradient(45deg, var(--success-color), #059669);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.swagger-ui .opblock .opblock-details .execute-wrapper .btn.execute:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Form inputs */
+.swagger-ui .opblock .parameters-container .parameter__name {
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.swagger-ui .opblock .parameters-container .parameter__type {
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+.swagger-ui .opblock .parameters-container .parameter__required {
+    color: var(--danger-color);
+    font-weight: 600;
+}
+
+.swagger-ui .opblock .parameters-container input,
+.swagger-ui .opblock .parameters-container select,
+.swagger-ui .opblock .parameters-container textarea {
+    border-radius: 8px;
+    border: 2px solid #e5e7eb;
+    padding: 8px 12px;
+    transition: all 0.3s ease;
+}
+
+.swagger-ui .opblock .parameters-container input:focus,
+.swagger-ui .opblock .parameters-container select:focus,
+.swagger-ui .opblock .parameters-container textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.25);
+}
+
+/* Response codes */
+.swagger-ui .opblock .responses-wrapper .response-col_status {
+    font-weight: 600;
+}
+
+.swagger-ui .opblock .responses-wrapper .response-col_status.response-200 {
+    color: var(--success-color);
+}
+
+.swagger-ui .opblock .responses-wrapper .response-col_status.response-400 {
+    color: var(--warning-color);
+}
+
+.swagger-ui .opblock .responses-wrapper .response-col_status.response-401 {
+    color: var(--danger-color);
+}
+
+.swagger-ui .opblock .responses-wrapper .response-col_status.response-404 {
+    color: var(--danger-color);
+}
+
+.swagger-ui .opblock .responses-wrapper .response-col_status.response-500 {
+    color: var(--danger-color);
+}
+
+/* Models section */
+.swagger-ui .models {
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    margin: 2rem 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    border: none;
+}
+
+.swagger-ui .models h4 {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.swagger-ui .models .model {
+    border-radius: 10px;
+    border: 2px solid #e5e7eb;
+    margin-bottom: 1rem;
+    overflow: hidden;
+}
+
+.swagger-ui .models .model .model-box {
+    background: #f8fafc;
+    padding: 1rem;
+}
+
+.swagger-ui .models .model .model-box .model-title {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* Authorization */
+.swagger-ui .authorization__btn {
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 600;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.swagger-ui .authorization__btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Overall page styling */
+.swagger-ui {
+    background: #f8fafc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.swagger-ui .scheme-container {
+    background: white;
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin: 2rem 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    border: none;
+}
+
+.swagger-ui .scheme-container .schemes-title {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.swagger-ui .scheme-container .schemes-container {
+    display: flex;
+    gap: 1rem;
+}
+
+.swagger-ui .scheme-container .schemes-container .scheme {
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.swagger-ui .scheme-container .schemes-container .scheme:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .swagger-ui .info .title {
+        font-size: 2rem !important;
+    }
+    
+    .swagger-ui .opblock .opblock-summary {
+        padding: 1rem;
+    }
+    
+    .swagger-ui .opblock .opblock-details {
+        padding: 1rem;
+    }
+    
+    .swagger-ui .models {
+        padding: 1.5rem;
+    }
+}
